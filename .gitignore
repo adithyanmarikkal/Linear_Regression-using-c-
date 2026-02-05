@@ -1,0 +1,29 @@
+# Compiled executables
+linear_regression
+linear_regression_demo
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.lib
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (optional)
+model.txt
